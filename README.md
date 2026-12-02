@@ -17,7 +17,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,java,c,pytorch,tensorflow,powerbi,R,sklearn,opencv,flask,html,css,js,sqlite,mysql,git,github,vscode&perline=8" alt="Technical Skills" />
+    <img src="https://skillicons.dev/icons?i=python,java,c,pytorch,tensorflow,sklearn,opencv,flask,html,css,js,sqlite,mysql,git,github,vscode&perline=8" alt="Technical Skills" />
   </a>
 </p>
 
@@ -55,5 +55,4 @@
   <a href="mailto:your-email@example.com"><img src="https://skillicons.dev/icons?i=gmail" height="38" alt="Mail" /></a>&nbsp;&nbsp;
   <a href="https://leetcode.com/u/monisha_nair123/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" height="38" alt="LeetCode" /></a>&nbsp;&nbsp;
   <a href="https://www.hackerrank.com/profile/nairtina4"><img src="https://cdn.simpleicons.org/hackerrank/00EA64" height="38" alt="HackerRank" /></a>&nbsp;&nbsp;
-  <a href="https://www.youtube.com"><img src="[https://www.youtube.com/@Monishanair7608]" height="38" alt="YouTube" /></a>
 </p>
