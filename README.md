@@ -53,7 +53,7 @@
   <a href="https://www.linkedin.com/in/monisha-nair-910057363/"><img src="https://skillicons.dev/icons?i=linkedin" height="38" alt="LinkedIn" /></a>&nbsp;&nbsp;
   <a href="https://www.geeksforgeeks.org/profile/nairt0hz6"><img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" height="38" alt="GeeksforGeeks" /></a>&nbsp;&nbsp;
   <a href="mailto:your-email@example.com"><img src="https://skillicons.dev/icons?i=gmail" height="38" alt="Mail" /></a>&nbsp;&nbsp;
-  <a href="https://leetcode.com"><img src="https://cdn.simpleicons.org/leetcode/FFA116" height="38" alt="LeetCode" /></a>&nbsp;&nbsp;
-  <a href="https://www.hackerrank.com"><img src="https://cdn.simpleicons.org/hackerrank/00EA64" height="38" alt="HackerRank" /></a>&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/monisha_nair123/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" height="38" alt="LeetCode" /></a>&nbsp;&nbsp;
+  <a href="https://www.hackerrank.com/profile/nairtina4"><img src="https://cdn.simpleicons.org/hackerrank/00EA64" height="38" alt="HackerRank" /></a>&nbsp;&nbsp;
   <a href="https://www.youtube.com"><img src="https://cdn.simpleicons.org/youtube/FF0000" height="38" alt="YouTube" /></a>
 </p>
