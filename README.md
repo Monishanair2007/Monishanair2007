@@ -7,9 +7,9 @@
 </p>
 
 ### 👩‍💻 About Me
-- 🔭 Passionate about building **clean, practical software and web applications**
-- 🌱 Exploring **Python, Backend Development, Databases & Modern Web Technologies**
-- 💬 Ask me about **Python, Flask, HTML5, CSS3, and SQL**
+- 🔭 Passionate about building **clean, practical software, AI/ML models, and web applications**
+- 🌱 Exploring **Machine Learning (ML), Deep Learning (DL), Natural Language Processing (NLP) & Backend Systems**
+- 💬 Ask me about **Python, Java, C, SQL, ML/DL, and Web Development**
 - ⚡ Always excited to learn new tools and solve real-world problems
 
 ---
@@ -18,8 +18,16 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,flask,html,css,js,sqlite,mysql,git,github,vscode" alt="Technical Skills" />
+    <img src="https://skillicons.dev/icons?i=python,java,c,flask,pytorch,sklearn,html,css,js,sqlite,mysql,git,github,vscode" alt="Technical Skills" />
   </a>
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/Machine%20Learning%20(ML)-A855F7?style=flat-square" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Deep%20Learning%20(DL)-FE428E?style=flat-square" alt="Deep Learning" />
+  <img src="https://img.shields.io/badge/NLP-06B6D4?style=flat-square" alt="NLP" />
 </p>
 
 ---
